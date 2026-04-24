@@ -1,6 +1,6 @@
 # Frontend Mentor - URL Shortening API Landing Page
 
-This is my solution to the [URL Shortening API Landing Page challenge on Frontend Mentor](https://www.frontendmentor.io).
+This is my solution to the Kodecamp Intermediate Test.
 
 ## Overview
 
