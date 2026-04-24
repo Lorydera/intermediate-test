@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Shortly URL shortening API Challenge</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+ 
+<nav class="navbar navbar-expand-lg bg-white">
+  <div class="container">
+ 
+    <a class="navbar-brand" href="#">Shortly</a>
+ 
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+ 
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav me-auto">
+        <li class="nav-item"><a class="nav-link" href="#">Features</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Pricing</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Resources</a></li>
+      </ul>
+ 
+      <div class="d-flex align-items-center gap-4">
+        <a href="#" class="btn-login">Login</a>
+        <a href="#" class="btn-signup">Sign Up</a>
+      </div>
+    </div>
+ 
+  </div>
+</nav>
+
+ <!-- hero section -->
+<section class="hero">
+  <div class="container">
+    <div class="row align-items-center">
+ 
+      <div class="col-md-6 order-2 order-md-1">
+        <h1 class="hero-title">More than just shorter links</h1>
+        <p class="hero-subtitle">
+          Build your brand's recognition and get detailed insights
+          on how your links are performing.
+        </p>
+        <a href="#" class="btn-get-started">Get Started</a>
+      </div>
+      <div class="col-12 col-md-6 order-1 order-md-2 p-0">
+  <img src="./images/illustration-working.svg" alt="Person working at a desk" class="hero-img" />
+</div>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Shortener -->
+<section class="shortener">
+  <div class="container">
+    <div class="shortener-box">
+ 
+      <form id="shortenForm" class="shortener-form">
+        <input type="text" id="urlInput" class="shortener-input" placeholder="Shorten a link here..." />
+        <button type="submit" class="shortener-btn">Shorten It!</button>
+      </form>
+      <small class="error-text d-none" id="errorText">Please add a link</small>
+ 
+    </div>
+
+    <!-- Shortner results -->
+    <div class="results-list" id="resultsList"></div>
+ 
+  </div>
+</section>
+
+<section class="stats-section">
+  <div class="container">
+
+    <!-- Heading -->
+    <div class="text-center stats-header">
+      <h2>Advanced Statistics</h2>
+      <p>
+        Track how your links are performing across the web with
+        our advanced statistics dashboard.
+      </p>
+    </div>
+
+    <!-- Cards -->
+    <div class="row position-relative stats-row">
+
+      <!-- Line -->
+      <div class="stats-line"></div>
+
+      <!-- Card 1 -->
+      <div class="col-md-4">
+        <div class="stats-card">
+          <div class="icon-circle">
+            <img src="./images/icon-brand-recognition.svg" alt="">
+          </div>
+          <h5>Brand Recognition</h5>
+          <p>
+            Boost your brand recognition with each click. Generic links don’t
+            mean a thing. Branded links help instil confidence in your content.
+          </p>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-md-4">
+        <div class="stats-card offset-card">
+          <div class="icon-circle">
+            <img src="./images/icon-detailed-records.svg" alt="">
+          </div>
+          <h5>Detailed Records</h5>
+          <p>
+            Gain insights into who is clicking your links. Knowing when and
+            where people engage with your content helps inform better decisions.
+          </p>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-md-4">
+        <div class="stats-card offset-card-2">
+          <div class="icon-circle">
+            <img src="./images/icon-fully-customizable.svg" alt="">
+          </div>
+          <h5>Fully Customizable</h5>
+          <p>
+            Improve brand awareness and content discoverability through
+            customizable links, supercharging audience engagement.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CTA Section -->
+<section class="cta-section">
+  <div class="container text-center">
+    <h2 class="cta-title">Boost your links today</h2>
+    <a href="#" class="btn-get-started">Get Started</a>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="container">
+    <div class="row align-items-start">
+
+      <!-- Logo -->
+      <div class="col-md-3 mb-4 mb-md-0">
+        <h3 class="footer-logo">Shortly</h3>
+      </div>
+
+      <!-- Links -->
+      <div class="col-12 col-md-2">
+        <h6 class="footer-title">Features</h6>
+        <ul class="footer-links">
+          <li><a href="#">Link Shortening</a></li>
+          <li><a href="#">Branded Links</a></li>
+          <li><a href="#">Analytics</a></li>
+        </ul>
+      </div>
+
+      <div class="col-12 col-md-2">
+        <h6 class="footer-title">Resources</h6>
+        <ul class="footer-links">
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Developers</a></li>
+          <li><a href="#">Support</a></li>
+        </ul>
+      </div>
+
+      <div class="col-12 col-md-2">
+        <h6 class="footer-title">Company</h6>
+        <ul class="footer-links">
+          <li><a href="#">About</a></li>
+          <li><a href="#">Our Team</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Social icons -->
+      <div class="col-md-3 d-flex justify-content-md-end mt-4 mt-md-0">
+        <div class="footer-socials">
+          <a href="#"><img src="./images/icon-facebook.svg" alt="Facebook"></a>
+          <a href="#"><img src="./images/icon-twitter.svg" alt="Twitter"></a>
+          <a href="#"><img src="./images/icon-pinterest.svg" alt="Pinterest"></a>
+          <a href="#"><img src="./images/icon-instagram.svg" alt="Instagram"></a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+  const form = document.getElementById('shortenForm');
+  const input = document.getElementById('urlInput');
+  const errorText = document.getElementById('errorText');
+  const resultsList = document.getElementById('resultsList');
+ 
+  async function shortenUrl(url) {
+    const proxyUrl = 'https://api.allorigins.win/get?url=' + encodeURIComponent('https://tinyurl.com/api-create.php?url=' + encodeURIComponent(url));
+    const response = await fetch(proxyUrl);
+    const data = await response.json();
+    return data.contents;
+  }
+ 
+  function addResult(original, shortened) {
+    const item = document.createElement('div');
+    item.className = 'result-item';
+    item.innerHTML = `
+      <span class="result-original">${original}</span>
+      <span class="result-short">${shortened}</span>
+      <button class="btn-copy">Copy</button>
+    `;
+ 
+    item.querySelector('.btn-copy').addEventListener('click', function () {
+      navigator.clipboard.writeText(shortened);
+      this.textContent = 'Copied!';
+      this.classList.add('copied');
+      setTimeout(() => {
+        this.textContent = 'Copy';
+        this.classList.remove('copied');
+      }, 2000);
+    });
+ 
+    resultsList.prepend(item);
+  }
+ 
+  form.addEventListener('submit', async function (e) {
+    e.preventDefault();
+ 
+    const url = input.value.trim();
+ 
+    if (!url) {
+      input.classList.add('is-error');
+      errorText.classList.remove('d-none');
+      return;
+    }
+ 
+    input.classList.remove('is-error');
+    errorText.classList.add('d-none');
+ 
+    const btn = form.querySelector('.shortener-btn');
+    btn.textContent = 'Shortening...';
+    btn.disabled = true;
+ 
+    try {
+      const shortUrl = await shortenUrl(url);
+      addResult(url, shortUrl);
+      input.value = '';
+    } catch (err) {
+      errorText.textContent = 'Something went wrong. Try again.';
+      errorText.classList.remove('d-none');
+    } finally {
+      btn.textContent = 'Shorten It!';
+      btn.disabled = false;
+    }
+  });
+</script>
+ 
+</body>
+</html>
